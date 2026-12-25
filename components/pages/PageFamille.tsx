@@ -134,9 +134,17 @@ export default function PageFamille({ page, langue }: { page: Page; langue: Lang
             {S.robes.intro?.map((p, i) => (
               <p key={i} className={i > 0 ? "mt-3" : undefined}>
                 {p}
+                {S.robes.appel?.dans === i && (
+                  <>
+                    {" "}
+                    <Link href={S.robes.appel.href} className="souligne">
+                      {S.robes.appel.texte}
+                    </Link>
+                  </>
+                )}
               </p>
             ))}
-            {S.robes.appel && (
+            {S.robes.appel && S.robes.appel.dans === undefined && (
               <p className={S.robes.intro?.length ? "mt-3" : undefined}>
                 <Link href={S.robes.appel.href} className="souligne">
                   {S.robes.appel.texte}

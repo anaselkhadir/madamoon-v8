@@ -78,9 +78,9 @@ export const PAGES_FAMILLES: PageFamille[] = [
       robes: {
         titre: "Nos robes de mariée bohèmes",
         intro: [
-          "Certains modèles illustrent cet esprit par un corsage travaillé, des motifs floraux en relief et une jupe fluide. D'autres associent dentelle, décolleté en V et manches légères. Ces descriptions présentent des inspirations de coupe et de matière ; la disponibilité des références est à confirmer auprès de la boutique.",
+          "Certains modèles illustrent cet esprit par un corsage travaillé, des motifs floraux en relief et une jupe fluide. D'autres associent dentelle, décolleté en V et manches légères. Ces descriptions présentent des inspirations de coupe et de matière ;",
         ],
-        appel: { texte: "Consultez notre catalogue de robes de mariée pour trouver votre robe de mariée bohème.", href: "/robes" },
+        appel: { texte: "consultez notre catalogue de robes de mariée pour trouver votre robe de mariée bohème.", href: "/robes", dans: 0 },
         liste: [
           { slug: "helene" },
           { slug: "murielle" },
@@ -93,7 +93,7 @@ export const PAGES_FAMILLES: PageFamille[] = [
         {
           titre: "Ce qui fait le bohème",
           texte:
-            "Le style bohème repose sur une sensation de liberté : matières souples et fluides, dentelle florale, manches aériennes et détails peu contraignants. Pour choisir une robe de mariée bohème, pensez aussi au lieu de réception, à la saison et à votre aisance lorsque vous marchez ou dansez.",
+            "Le style bohème repose sur une sensation de liberté : matières fluides, dentelle florale, manches aériennes et détails peu contraignants. Pour choisir une robe de mariée bohème, pensez aussi au lieu de réception, à la saison et à votre aisance lorsque vous marchez ou dansez.",
         },
         {
           titre: "Bohème chic ou champêtre ?",
@@ -339,10 +339,10 @@ export const PAGES_FAMILLES: PageFamille[] = [
       robes: {
         titre: "Nos robes de mariée en dentelle",
         intro: [
-          "Les exemples présentés illustrent plusieurs associations possibles : dentelle de Chantilly avec une ligne près du corps, dentelle d'Alençon et décolleté en V, ou encore dentelle sur une silhouette trapèze à manches longues. Les modèles et finitions visibles peuvent évoluer ; contactez MADAMOON pour connaître les références actuellement accessibles.",
+          "Les exemples présentés illustrent plusieurs associations possibles : dentelle de Chantilly avec une ligne près du corps, dentelle d'Alençon et décolleté en V, ou encore dentelle sur une silhouette trapèze à manches longues. Les modèles et finitions visibles peuvent évoluer ;",
           "La dentelle peut être utilisée sur toute la silhouette ou comme détail : dos illusion, manches, corsage, bordure ou empiècement. Une application partielle permet aussi de l'associer à une matière unie, comme le crêpe ou le satin mat.",
         ],
-        appel: { texte: "Réservez votre essayage privé MADAMOON pour découvrir toutes les possibilités de personnalisation.", href: "/rendez-vous" },
+        appel: { texte: "réservez votre essayage privé MADAMOON pour découvrir toutes les possibilités de personnalisation.", href: "/rendez-vous", dans: 0 },
         liste: [
           { slug: "oksana" },
           { slug: "summer" },
@@ -686,10 +686,10 @@ export const PAGES_FAMILLES: PageFamille[] = [
       robes: {
         titre: "Nos robes de mariée bustier",
         intro: [
-          "Les exemples illustrent plusieurs interprétations du bustier : décolleté cœur associé au satin mat, corsage sculpté sur une jupe trapèze ou structure plus travaillée avec une taille marquée. Les détails et accessoires varient selon les créations ; la disponibilité de chaque référence est à confirmer.",
+          "Les exemples illustrent plusieurs interprétations du bustier : décolleté cœur associé au satin mat, corsage sculpté sur une jupe trapèze ou structure plus travaillée avec une taille marquée. Les détails varient selon les créations ; la disponibilité de chaque référence est à",
           "Certains bustiers peuvent être complétés par des bretelles amovibles. Cette option permet de faire évoluer le rendu et le niveau de maintien ; elle dépend de la construction propre à chaque modèle.",
         ],
-        appel: { texte: "Vérifier les modèles dans notre catalogue de robes de mariée.", href: "/robes" },
+        appel: { texte: "vérifier dans notre catalogue de robes de mariée.", href: "/robes", dans: 0 },
         liste: [
           { slug: "sheridan" },
           { slug: "finell" },

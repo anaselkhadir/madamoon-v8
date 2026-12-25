@@ -1334,7 +1334,7 @@ export const FAQ = [
   },
   {
     q: "Comment se passent les essayages au showroom ?",
-    r: "Dès que vous avez pris rendez-vous, le showroom est privatisé pour vous pendant une heure. Vous pouvez venir accompagnée de votre famille ou de vos amies. Afin de mieux préserver nos robes de mariée, merci de vous présenter sans maquillage : nous sommes certaines que vous êtes belle au naturel.",
+    r: "Dès que vous avez pris rendez-vous, le showroom est privatisé pour vous pendant une heure. Vous pouvez venir accompagnée de votre famille ou de vos amies. Afin de mieux préserver nos robes de mariée, merci de vous présenter sans maquillage (crèmes teintées…).",
   },
   {
     q: "Quelles sont les étapes d'une confection sur mesure ?",

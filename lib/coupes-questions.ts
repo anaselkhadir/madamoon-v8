@@ -626,7 +626,7 @@ export const QUESTIONS_COUPES: Record<string, QuestionCoupe[]> = {
     {
       slug: "difference-robe-princesse-robe-trapeze",
       q: "Quelle différence entre une robe princesse et une robe trapèze ?",
-      r: "La robe trapèze dessine une ligne qui s'élargit doucement vers le bas ; la robe princesse mise sur un volume plus affirmé à partir de la taille et une taille souvent soulignée. Les frontières peuvent varier selon le patronage et les matières.",
+      r: "La robe trapèze dessine une ligne qui s'élargit doucement vers le bas ; la robe princesse mise sur un volume plus affirmé à partir de la taille. Les frontières peuvent varier selon le patronage et les matières.",
       description:
         "Robe princesse ou robe trapèze : la trapèze s'ouvre en A, la princesse marque la taille et assume le volume. La différence, et les modèles MADAMOON à Paris.",
       chapo:

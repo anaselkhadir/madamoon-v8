@@ -27,7 +27,7 @@ export const GUIDES: Guide[] = [
     chiffre: { avant: "À partir de", valeur: MAISON.prixDepart.replace(/\s*€$/, ""), apres: "euros" },
     titre: "Prix d'une robe de mariée à Paris",
     q: "Combien coûte une robe de mariée à Paris ?",
-    r: `Chez MADAMOON, les prix commencent à partir de ${MAISON.prixDepart} pour une confection sur mesure, retouches comprises. Le prix d'une robe de mariée dépend de la maison, de la matière et du travail de confection ; nous vous le donnons au showroom, modèle par modèle.`,
+    r: `Chez MADAMOON, les prix commencent à partir de ${MAISON.prixDepart} pour une confection sur mesure, retouches comprises. Le prix d'une robe de mariée dépend de sa maison de couture, de la matière et du travail de confection. Le prix de chaque robe vous est communiqué au showroom avant le début de l'essayage.`,
     description:
       "Prix d'une robe de mariée à Paris : à partir de 1 500 € sur mesure, retouches comprises, chez MADAMOON. Ce que le prix comprend, et ce qui le fait varier.",
     chapo:
@@ -36,7 +36,7 @@ export const GUIDES: Guide[] = [
       {
         titre: "Ce que le prix comprend",
         texte: [
-          `Pour un projet de confection sur mesure, la robe est préparée selon vos propres mensurations. Les retouches prévues dans la prestation sont incluses, selon les conditions communiquées lors du devis, et les étapes qui suivent le choix de votre robe vous sont expliquées avant le lancement.`,
+          `Pour un projet de confection sur mesure, la robe est préparée selon vos propres mensurations. Les retouches prévues dans la prestation sont incluses. Et les étapes qui suivent le choix de votre robe vous sont expliquées avant le lancement.`,
           "L'essayage, lui, ne se paie pas : sur rendez-vous, le showroom est privatisé pour vous pendant une heure, et vous y venez accompagnée de qui vous voulez.",
         ],
       },
@@ -614,7 +614,7 @@ export const GUIDES: Guide[] = [
     slug: "robe-de-mariee-apres-40-ans",
     titre: "Robe de mariée à 40, 50 ou 60 ans",
     q: "Quelle robe de mariée à 40, 50 ou 60 ans ?",
-    r: "Une robe de mariée ne se choisit pas en fonction d'un âge, mais selon vos préférences et le style de votre cérémonie. Le crêpe, le satin mat ou le mikado offrent des rendus différents ; une coupe trapèze ou fluide peut apporter de l'aisance. Avec ou sans manches, dos ouvert ou couvert, longueur courte ou longue : chaque détail se choisit selon ce dans quoi vous vous sentez bien.",
+    r: "Une robe de mariée ne se choisit pas en fonction d'un âge, mais selon vos préférences et le style de votre cérémonie. Le crêpe, le satin mat ou le mikado offrent des rendus différents ; une coupe trapèze ou fluide peut apporter de l'aisance. Avec ou sans manches, dos ouvert ou couvert, longue ou courte : chaque détail se choisit selon ce dans quoi vous vous sentez bien.",
     description:
       "Robe de mariée après 40, 50 ou 60 ans : matières, coupes, manches et cols qui aident, second mariage, mariage civil. Conseils du showroom MADAMOON, Paris 10e.",
     chapo:

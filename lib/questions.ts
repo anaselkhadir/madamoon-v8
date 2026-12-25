@@ -54,7 +54,9 @@ export type Style = {
   robes: {
     titre: string;
     intro?: string[];
-    appel?: { texte: string; href: string };
+    /* « dans » : le lien termine ce paragraphe d'« intro » au lieu de
+     * former le sien. */
+    appel?: { texte: string; href: string; dans?: number };
     liste: { slug: string; texte?: string }[];
   };
   /* Deux paragraphes côte à côte. */
