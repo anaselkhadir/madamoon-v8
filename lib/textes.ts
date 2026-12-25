@@ -684,9 +684,9 @@ const FR = {
      * tables ; ce bloc ne porte que les intitulés.
      */
     guides: {
-      titre: "Guides",
+      titre: "Guides et conseils pour choisir sa robe de mariée",
       accroche:
-        "Tout ce que la boutique a écrit pour vous aider à choisir : la coupe, la silhouette, l'essayage, le prix, les matières — avec les modèles du catalogue en photo, et des idées pour chaque style ou collection. Pourquoi la robe de mariée est-elle blanche, comment bien la choisir, quelle longueur, quelle forme : les réponses sont ici. Une question, une page.",
+        "Choisir sa robe de mariée soulève de nombreuses questions : quelle coupe privilégier, quelle matière choisir, quel budget prévoir ou quand commencer les recherches ? Nos guides réunissent des conseils pratiques pour vous aider à avancer étape par étape, que vous soyez au début de votre réflexion ou prête à organiser un essayage.",
       sommaire: "Au sommaire",
       coupes: "Les coupes",
       coupesTexte: "Ce qui définit chaque coupe, à qui elle va, comment la porter et l'accessoiriser.",

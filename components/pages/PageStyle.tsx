@@ -122,6 +122,22 @@ export default function PageStyle({
         <h2 id="robes" className="phrase" data-lever>
           {S.robes.titre}
         </h2>
+        {(S.robes.intro || S.robes.appel) && (
+          <div className="texte mesure-l mt-4" data-lever>
+            {S.robes.intro?.map((p, i) => (
+              <p key={i} className={i > 0 ? "mt-3" : undefined}>
+                {p}
+              </p>
+            ))}
+            {S.robes.appel && (
+              <p className={S.robes.intro?.length ? "mt-3" : undefined}>
+                <Link href={S.robes.appel.href} className="souligne">
+                  {S.robes.appel.texte}
+                </Link>
+              </p>
+            )}
+          </div>
+        )}
         <ul className="mt-7 grid gap-x-[clamp(1rem,2.2vw,1.75rem)] gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
           {S.robes.liste.map((item, j) => {
             const r = robe(item.slug);
@@ -140,7 +156,7 @@ export default function PageStyle({
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 31vw"
                   priorite={j < 3}
                 />
-                <p className="texte mt-4 max-w-[38ch]">{item.texte}</p>
+                {item.texte && <p className="texte mt-4 max-w-[38ch]">{item.texte}</p>}
               </li>
             );
           })}

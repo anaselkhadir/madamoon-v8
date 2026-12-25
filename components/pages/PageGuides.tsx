@@ -27,7 +27,7 @@ import { collection } from "@/lib/schema";
  * pas de nombres affichés.
  */
 
-type Groupe = { titre: string; href?: string; liens: { href: string; q: string }[] };
+type Groupe = { titre: string; href?: string; texte?: string; liens: { href: string; q: string }[] };
 
 function Theme({
   id,
@@ -65,7 +65,9 @@ function Theme({
             </h3>
             {/* Deux colonnes dès la tablette : une coupe et ses quatorze
               * questions tiennent sur un écran. */}
-            <ul className="grid gap-x-[clamp(1.5rem,4vw,3rem)] md:grid-cols-2 lg:col-span-9">
+            <div className="lg:col-span-9">
+            {g.texte && <p className="texte mesure-l mb-4 lg:pt-2.5">{g.texte}</p>}
+            <ul className="grid gap-x-[clamp(1.5rem,4vw,3rem)] md:grid-cols-2">
               {g.liens.map((x) => (
                 <li key={x.href} className="border-t border-fil">
                   <Link
@@ -80,6 +82,7 @@ function Theme({
                 </li>
               ))}
             </ul>
+            </div>
           </div>
         ))}
     </section>
@@ -132,6 +135,8 @@ export default function PageGuides({ langue }: { langue: Langue }) {
           { titre: "Les guides", liens: GUIDES.map((g) => ({ href: `/guides/${g.slug}`, q: g.titre })) },
           {
             titre: "Styles, matières, détails et grande taille",
+            texte:
+              "Découvrez nos pages consacrées aux styles et aux détails : robe de mariée bohème à Paris, robe de mariée en dentelle à Paris, robe de mariée bustier à Paris. Ces articles présentent les caractéristiques de chaque style et les éléments à prendre en compte lors d'un essayage.",
             liens: PAGES_FAMILLES.map((p) => ({ href: adresseFamille(p), q: p.titre })),
           },
         ]
@@ -143,7 +148,7 @@ export default function PageGuides({ langue }: { langue: Langue }) {
           {
             id: "guides",
             titre: "Choisir sa robe",
-            texte: "Le prix, les styles, les matières et les détails : des pages qui répondent à ce que l'on cherche avant d'avoir choisi une coupe.",
+            texte: "Des conseils pour mieux comprendre les styles, les tissus, les détails et le budget d'une robe de mariée.",
             groupes: guides,
           },
         ]

@@ -1372,7 +1372,7 @@ export const FAQ = [
    * redire trois fois la même chose.
    */
   {
-    q: "Comment choisir sa robe de mariée selon sa morphologie ?",
+    q: "Comment choisir une robe de mariée selon sa morphologie ?",
     r: "Partez de votre silhouette : les coupes fluides et trapèze allongent une morphologie en O, les princesses et les trapèzes équilibrent une morphologie en A, les sirènes légères dessinent des courbes sur une morphologie en H. Pour une silhouette en 8 ou en X, toutes les coupes conviennent. Ce sont des pistes, pas des règles : l'essayage tranche.",
   },
   {

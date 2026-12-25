@@ -31,19 +31,19 @@ export const GUIDES: Guide[] = [
     description:
       "Prix d'une robe de mariée à Paris : à partir de 1 500 € sur mesure, retouches comprises, chez MADAMOON. Ce que le prix comprend, et ce qui le fait varier.",
     chapo:
-      "« Combien coûte une robe de mariée ? » C'est la première question que l'on nous pose, et elle mérite une réponse claire plutôt qu'une promesse de robe de mariée pas chère. Ce que le prix comprend chez MADAMOON, ce qui le fait varier d'un modèle à l'autre, la façon dont se passe le paiement : tout est dit ici, simplement.",
+      "Quel est le prix d'une robe de mariée à Paris ? Le budget dépend notamment de la matière, du niveau de détail, de la maison et du travail de confection. Ce guide présente les éléments qui influencent le tarif chez MADAMOON, ce qui est inclus dans une confection sur mesure et les questions à poser avant de confirmer votre projet.",
     sections: [
       {
         titre: "Ce que le prix comprend",
         texte: [
-          `La robe que vous choisissez au showroom est réalisée à l'atelier, selon vos mensurations, à partir de ${MAISON.prixDepart}. Les retouches sont comprises : nos couturières ajustent votre robe jusqu'au dernier essayage.`,
+          `Pour un projet de confection sur mesure, la robe est préparée selon vos propres mensurations. Les retouches prévues dans la prestation sont incluses, selon les conditions communiquées lors du devis, et les étapes qui suivent le choix de votre robe vous sont expliquées avant le lancement.`,
           "L'essayage, lui, ne se paie pas : sur rendez-vous, le showroom est privatisé pour vous pendant une heure, et vous y venez accompagnée de qui vous voulez.",
         ],
       },
       {
         titre: "Ce qui fait varier le prix d'une robe de mariée",
         texte: [
-          "Trois choses, pour l'essentiel. La matière, d'abord : une dentelle de Chantilly ou d'Alençon, un satin de soie, un crêpe, un tulle brodé n'appellent pas le même travail. La maison, ensuite : Watters Designs, Casablanca Bridal, Olya Mak et Monica Loretti ont chacune leur gamme. Le modèle, enfin : un corset perlé à la main, une très grande traîne, des manches amovibles ou une surjupe détachable se retrouvent dans le prix de la confection.",
+          "Le prix d'une robe de mariée dépend d'abord des matières : dentelle de Chantilly ou d'Alençon, satin, crêpe ou tulle brodé ne demandent pas le même travail. Il varie aussi selon la maison, la complexité du patronage et les finitions : broderies, corset travaillé, traîne ou éléments amovibles peuvent influencer le devis.",
         ],
       },
       {
@@ -283,24 +283,24 @@ export const GUIDES: Guide[] = [
   /* ————————————————————————————————————————— tissus ————— */
   {
     slug: "tissus-robe-de-mariee",
-    titre: "Les tissus d'une robe de mariée : tulle, dentelle, satin",
+    titre: "Les tissus d'une robe de mariée : dentelle, satin de soie, Mikado…",
     q: "Quels sont les tissus d'une robe de mariée ?",
-    r: "Le tulle et l'organza pour le volume et la transparence, la mousseline et la georgette pour le mouvement, la dentelle pour le décor, le satin, le mikado et le crêpe pour la tenue. Tous se retrouvent dans les robes MADAMOON, souvent à plusieurs sur une même robe.",
+    r: "Chaque tissu possède ses qualités : légèreté du tulle, transparence de l'organza, fluidité de la mousseline, relief de la dentelle et structure du mikado. Une même création peut combiner plusieurs matières.",
     description:
       "Tulle, organza, dentelles de Chantilly et d'Alençon, satin, mikado, crêpe : les tissus d'une robe de mariée, et les robes MADAMOON qui les portent.",
     chapo:
-      "Tulle pailleté, organza, dentelle de Chantilly, mikado, charmeuse : ces mots reviennent d'une robe à l'autre. Ils disent la tenue, le poids et la lumière d'une robe de mariée, mais on ne les connaît pas toujours. Ce guide en donne le sens, et nomme celles de nos robes qui les portent.",
+      "Le choix du tissu joue un rôle essentiel dans le rendu d'une robe de mariée. Tulle aérien, dentelle travaillée, satin lumineux ou mikado structuré : découvrez les caractéristiques de chaque matière et leur influence sur la silhouette, le confort et le mouvement.",
     sections: [
       {
         titre: "Le tulle : le volume et l'illusion",
         texte: [
-          "Un filet très fin, très léger, que l'on superpose pour donner du volume : la jupe de Carrie se compose de plusieurs couches de tulle pailleté ; celles de Dolores et d'Alicia sont en tulle et dentelle. Très souple, il fait aussi des fluides, comme Calla ou Agnessa. Couleur chair, il devient le tulle illusion des dos transparents de Venus, d'Uma ou de Montana. Une robe de mariage en tulle se choisit donc selon ce que vous lui demandez : du volume, de la douceur ou de la transparence.",
+          "Le tulle est un tissu léger qui peut être superposé pour créer du volume. Selon sa finesse et sa finition, il apporte un effet aérien, un voile transparent ou un aspect légèrement scintillant. En coloris chair, il peut aussi être utilisé pour réaliser des effets illusion au niveau du dos ou du corsage.",
         ],
       },
       {
         titre: "L'organza : la transparence qui tient",
         texte: [
-          "Plus raide que le tulle, plus brillant aussi, l'organza garde le volume sans en avoir le poids. Santana marie organza et tulle sur sa taille basque ; Fortune associe le crêpe stretch à l'organza satin, un organza plus lustré.",
+          "Plus structuré que le tulle, l'organza conserve une certaine tenue tout en restant léger. Il peut être associé au tulle pour créer du volume ou au crêpe pour jouer sur les contrastes de texture et de lumière.",
         ],
       },
       {
@@ -614,7 +614,7 @@ export const GUIDES: Guide[] = [
     slug: "robe-de-mariee-apres-40-ans",
     titre: "Robe de mariée à 40, 50 ou 60 ans",
     q: "Quelle robe de mariée à 40, 50 ou 60 ans ?",
-    r: "Celle qui vous ressemble, pas celle d'un âge : aucune de nos robes n'est faite « pour » les 40, 50 ou 60 ans. Ce qui aide, c'est une matière qui tient — crêpe, satin mat, mikado —, une coupe qui va à toutes — trapèze, fluide —, et des manches ou un dos couvert si vous le souhaitez : Montana, Pendant, Chastity. Pour un second mariage ou une mairie, une courte comme Elin, ou une longue simple comme Marie. L'essayage tranche.",
+    r: "Une robe de mariée ne se choisit pas en fonction d'un âge, mais selon vos préférences et le style de votre cérémonie. Le crêpe, le satin mat ou le mikado offrent des rendus différents ; une coupe trapèze ou fluide peut apporter de l'aisance. Avec ou sans manches, dos ouvert ou couvert, longueur courte ou longue : chaque détail se choisit selon ce dans quoi vous vous sentez bien.",
     description:
       "Robe de mariée après 40, 50 ou 60 ans : matières, coupes, manches et cols qui aident, second mariage, mariage civil. Conseils du showroom MADAMOON, Paris 10e.",
     chapo:
@@ -623,7 +623,7 @@ export const GUIDES: Guide[] = [
       {
         titre: "Il n'y a pas de robe « pour son âge »",
         texte: [
-          "Aucune de nos robes n'est associée à un âge, et c'est bien normal : une robe se choisit pour une silhouette, un lieu, une envie. Une mariée de 50 ans peut porter une sirène en dentelle comme une mariée de 28, si cette robe est la sienne. Ce qui change avec les années, c'est souvent ce que l'on veut montrer, et ce que l'on préfère couvrir — et là, notre sélection a de quoi répondre.",
+          "Aucun style n'est réservé à une tranche d'âge. Une robe sirène en dentelle, une coupe fluide ou une silhouette plus structurée peuvent convenir à différents profils. Le choix se fait selon le confort recherché, le contexte du mariage et les détails que vous souhaitez mettre en avant ou rendre plus discrets.",
         ],
       },
       {

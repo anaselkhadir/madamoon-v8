@@ -83,25 +83,25 @@ export const QUESTIONS_MORPHO: Partial<Record<Lettre, QuestionMorpho[]>> = {
     {
       slug: "reconnaitre-morphologie-o",
       q: "Comment reconnaître une morphologie en O ?",
-      r: "Vos épaules et vos hanches sont d'une largeur proche, et c'est la taille qui prend le plus de place ; la poitrine est généreuse et se remarque en premier. Devant le miroir, votre main descend des épaules aux hanches sans rencontrer de creux net à la taille.",
+      r: "Une morphologie en O présente généralement des épaules et des hanches de largeur proche, avec une taille peu marquée et des courbes davantage présentes au niveau du milieu du corps. Ces caractéristiques sont des repères généraux : les silhouettes réelles sont toujours plus nuancées.",
       description:
         "Reconnaître une morphologie en O : épaules et hanches proches, taille peu creusée, poitrine généreuse. Trois repères simples, dont un devant le miroir.",
       chapo:
-        "Trois repères suffisent, dont l'un se vérifie devant un miroir : on ne se situe jamais par la seule lecture.",
+        "Pour reconnaître une morphologie en O, on observe les proportions entre les épaules, la taille et les hanches. Ces repères donnent une indication, sans enfermer une personne dans une catégorie unique.",
       sections: [
         {
           titre: "Les trois repères",
-          texte: [],
+          texte: [
+            "Les épaules et les hanches présentent souvent une largeur comparable. La taille est moins marquée, et le volume se répartit différemment selon les personnes. La poitrine peut également être un élément important dans le choix des coupes et des décolletés.",
+          ],
           liste: [
-            "Le repère — vos épaules et vos hanches sont d'une largeur proche, et c'est la taille qui prend le plus de place.",
-            "La poitrine — elle est généreuse et se remarque en premier. Beaucoup de robes s'écrivent à partir de là.",
             "Devant le miroir — votre main descend des épaules aux hanches sans rencontrer de creux net à la taille.",
           ],
         },
         {
           titre: "À ne pas confondre",
           texte: [
-            "La morphologie en H a elle aussi une taille peu marquée, mais sur une ligne droite, sans la poitrine ni les courbes du O. La morphologie en 8 a des épaules et des hanches équilibrées comme le O, mais une taille nettement marquée.",
+            "La morphologie en H présente généralement une ligne plus droite, avec une taille peu marquée. La morphologie en 8 se distingue par une taille plus dessinée et des épaules et hanches équilibrées. Ces catégories restent des outils de lecture simplifiés.",
           ],
         },
         {
@@ -1002,11 +1002,11 @@ export const QUESTIONS_MORPHO: Partial<Record<Lettre, QuestionMorpho[]>> = {
     {
       slug: "robe-de-mariee-hanches-larges",
       q: "Quelle robe de mariée choisir quand les hanches sont plus larges que les épaules ?",
-      r: "Une princesse ou une trapèze : une robe dont la jupe s'ouvre dès la taille et suit les hanches sans les mouler, avec un haut travaillé qui équilibre. Rien à cacher : la jupe accompagne les hanches, le haut fait le reste.",
+      r: "Pour une morphologie en A, les coupes trapèze ou princesse peuvent être des pistes intéressantes : leur jupe s'évase à partir de la taille, tandis que le corsage peut attirer le regard vers le haut. Le choix dépend toutefois du volume souhaité et de votre style.",
       description:
         "Robe de mariée pour des hanches plus larges que les épaules : une jupe qui s'ouvre dès la taille, un haut travaillé. Princesse ou trapèze chez MADAMOON.",
       chapo:
-        "Des hanches plus larges que les épaules n'appellent pas une robe qui les cache, mais une robe qui les accompagne.",
+        "Une morphologie en A se caractérise généralement par des hanches plus larges que les épaules. Pour choisir une robe de mariée, plusieurs éléments peuvent être pris en compte : la ligne de la jupe, la matière, le décolleté et les détails du haut.",
       sections: [
         {
           titre: "Une jupe qui accompagne",
@@ -1017,13 +1017,13 @@ export const QUESTIONS_MORPHO: Partial<Record<Lettre, QuestionMorpho[]>> = {
         {
           titre: "Une matière qui tombe",
           texte: [
-            "Un tulle léger ou une dentelle donnent une jupe aérienne, qui ne marque pas ; un mikado, une jupe structurée, qui garde sa forme. Quant au satin très fin, qui colle, il se juge à l'essayage.",
+            "Le tissu modifie le tombé de la jupe : le tulle et certaines dentelles apportent de la légèreté, tandis que le mikado offre davantage de structure. Le satin fin peut suivre plus près les formes. Le rendu dépend aussi de la doublure et de la construction.",
           ],
         },
         {
           titre: "Un haut qui équilibre",
           texte: [
-            "L'autre moitié du travail revient au haut : un bustier travaillé, une encolure qui élargit les épaules, des manches ou des bretelles qui comptent.",
+            "Le corsage contribue lui aussi à l'équilibre de la silhouette. Un décolleté bateau, des manches, des bretelles travaillées ou des détails au niveau des épaules peuvent modifier les proportions visuelles.",
           ],
         },
       ],

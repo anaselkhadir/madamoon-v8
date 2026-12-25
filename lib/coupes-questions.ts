@@ -72,7 +72,7 @@ export const QUESTIONS_COUPES: Record<string, QuestionCoupe[]> = {
       description:
         "Robe de mariée sirène : à quelles morphologies convient-elle ? En premier pour H, 8 et X, à essayer pour O et A. Les conseils de la boutique MADAMOON.",
       chapo:
-        "On dit volontiers la sirène réservée aux silhouettes en sablier. Elle va pourtant à bien d'autres, à une condition.",
+        "La coupe sirène n'est pas réservée à une seule morphologie. Son effet dépend de la façon dont elle épouse le buste, la taille et les hanches, mais aussi du tissu et de la construction. Voici les repères pour comprendre à quelles silhouettes elle peut convenir et quels détails observer.",
       sections: [
         {
           titre: "Les morphologies pour qui elle vient en premier",
@@ -86,13 +86,13 @@ export const QUESTIONS_COUPES: Record<string, QuestionCoupe[]> = {
         {
           titre: "Celles pour qui elle vaut l'essai",
           texte: [
-            "En O, elle veut une matière qui tient, un crêpe plutôt qu'un satin léger, et se juge en cabine bien mieux que sur une photographie. En A, elle se porte très bien dès que le haut a de quoi équilibrer : une manche, une bretelle large, un décolleté travaillé.",
+            "Pour une morphologie en O, une matière avec de la tenue, comme certains crêpes, peut offrir un rendu plus structuré. Pour une morphologie en A, un décolleté travaillé, des manches ou des bretelles plus présentes peuvent contribuer à équilibrer la silhouette. Ces repères restent indicatifs : chaque coupe dépend de sa construction.",
           ],
         },
         {
           titre: "Aucune ne l'interdit",
           texte: [
-            "Une morphologie n'exclut jamais une robe : elle dit seulement par où commencer. Beaucoup de mariées repartent avec une sirène qu'elles n'avaient pas prévu d'essayer.",
+            "La morphologie est un repère, pas une règle. Elle permet d'identifier des pistes, mais le rendu final dépend de la coupe, du tissu et de vos préférences. Une robe de mariée sirène peut ainsi être envisagée au-delà des idées reçues.",
           ],
         },
       ],
@@ -626,11 +626,11 @@ export const QUESTIONS_COUPES: Record<string, QuestionCoupe[]> = {
     {
       slug: "difference-robe-princesse-robe-trapeze",
       q: "Quelle différence entre une robe princesse et une robe trapèze ?",
-      r: "Toutes deux ont un buste ajusté et une jupe qui s'élargit. La trapèze s'ouvre en A, régulièrement, sans ampleur excessive ; la princesse marque la taille par un corset et assume un vrai volume de jupe. Plusieurs de nos robes se situent entre les deux.",
+      r: "La robe trapèze dessine une ligne qui s'élargit doucement vers le bas ; la robe princesse mise sur un volume plus affirmé à partir de la taille et une taille souvent soulignée. Les frontières peuvent varier selon le patronage et les matières.",
       description:
         "Robe princesse ou robe trapèze : la trapèze s'ouvre en A, la princesse marque la taille et assume le volume. La différence, et les modèles MADAMOON à Paris.",
       chapo:
-        "Elles ont le même départ : un buste ajusté. C'est la jupe qui les sépare.",
+        "Pour distinguer une robe princesse d'une robe trapèze, observez la jupe. Les deux coupes peuvent partir d'un corsage ajusté, mais elles ne créent pas le même volume ni le même mouvement.",
       sections: [
         {
           titre: "Ce qu'elles partagent",
@@ -640,16 +640,14 @@ export const QUESTIONS_COUPES: Record<string, QuestionCoupe[]> = {
         },
         {
           titre: "Ce qui les distingue",
-          texte: [],
-          liste: [
-            "La trapèze — la jupe s'ouvre en A, en ligne droite depuis la taille. Nous la tenons pour la coupe la plus universelle.",
-            "La princesse — un corset travaillé, une taille marquée et une jupe ample, au volume assumé : la silhouette d'une robe de bal.",
+          texte: [
+            "La trapèze privilégie une ligne en A et un volume progressif ; la princesse évoque une silhouette de bal, avec une taille soulignée et une jupe généreuse et spectaculaire.",
           ],
         },
         {
           titre: "Entre les deux",
           texte: [
-            "Hayes, Sienna et Charlotte sont des robes « princesse ou trapèze » : le volume de leur jupe les place à la frontière entre les deux coupes. C'est en cabine, sur vous, que l'on voit de quel côté elles penchent.",
+            "Certaines créations se situent entre les deux catégories : le volume de la jupe, la structure du corsage et le choix du tissu peuvent donner un rendu intermédiaire. Les modèles cités dans les visuels sont des exemples de construction ; leur disponibilité est à vérifier dans le catalogue de nos robes de mariée.",
           ],
         },
       ],

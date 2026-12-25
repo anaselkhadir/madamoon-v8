@@ -48,7 +48,15 @@ export type Article = {
 };
 
 export type Style = {
-  robes: { titre: string; liste: { slug: string; texte: string }[] };
+  /* « intro » et « appel » : un texte d'ensemble sous le titre, à la place
+   * des descriptions robe par robe (réécriture du 7 décembre 2026 : les
+   * modèles montrés sont des exemples, leur disponibilité est à confirmer). */
+  robes: {
+    titre: string;
+    intro?: string[];
+    appel?: { texte: string; href: string };
+    liste: { slug: string; texte?: string }[];
+  };
   /* Deux paragraphes côte à côte. */
   colonnes: { titre: string; texte: string }[];
   /* Une robe d'une autre coupe, en écho. */
